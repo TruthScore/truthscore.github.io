@@ -20,7 +20,7 @@ const Hero = () => {
 
             {/* Subheading */}
             <p className="text-lg text-muted-foreground leading-relaxed max-w-md">
-              TruthScore scores the journalism in the article you're reading: scored by Verity, our journalism model, checked by a five-model AI council, and readable in seconds.
+              TruthScore scores the journalism in the article you're reading: a council of five AI models rates it on nine dimensions, usually in about half a minute, and instantly for articles already scored.
             </p>
 
             {/* Key fact. The old "news items scored" counter was a placeholder figure, not a real count. */}
