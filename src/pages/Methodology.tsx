@@ -54,7 +54,7 @@ const DIMENSIONS = [
 ];
 
 const BANDS = [
-  { label: "Verified", range: "7.93 and above", color: "#22C55E" },
+  { label: "Highly Reliable", range: "7.93 and above", color: "#22C55E" },
   { label: "Generally Reliable", range: "6.83 – 7.92", color: "#84CC16" },
   { label: "Mixed Signals", range: "5.50 – 6.82", color: "#EAB308" },
   { label: "Caution", range: "3.87 – 5.49", color: "#F97316" },
@@ -70,7 +70,7 @@ const Methodology = () => {
         <div className="mb-10 space-y-2">
           <p className="font-mono text-xs text-muted-foreground uppercase tracking-wide">Methodology</p>
           <h1 className="text-3xl font-semibold text-foreground">How TruthScore scores</h1>
-          <p className="text-muted-foreground">Last updated: 30 September 2026</p>
+          <p className="text-muted-foreground">Last updated: 16 December 2026</p>
         </div>
 
         <div className="prose-custom space-y-8 text-sm text-foreground leading-relaxed">
@@ -129,6 +129,11 @@ const Methodology = () => {
               The overall score places the article in one of five bands. The boundaries were set from
               the observed distribution of more than a thousand scored articles, not picked in advance,
               so each band means something relative to real reporting.
+            </p>
+            <p className="text-muted-foreground">
+              The top band was called "Verified" until December 2026. TruthScore rates the journalism in
+              an article and does not check its claims against outside evidence, so it is now called
+              "Highly Reliable".
             </p>
             <ul className="space-y-2">
               {BANDS.map((b) => (
