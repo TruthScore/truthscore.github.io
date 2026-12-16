@@ -9,12 +9,12 @@ import { PLANS, DEDICATED_OPENS, dedicatedHasOpened } from "@/lib/plans";
 const HOW_IT_WORKS = [
   {
     eyebrow: "01",
-    title: "Scored by Verity, checked by a council",
-    body: "Verity, a model we trained specifically to assess journalism, scores each article on nine dimensions. Five leading AI models score it independently as a check, and wherever they disagree, you see it.",
+    title: "Scored by a council of five AI models",
+    body: "Five leading AI models score each article independently on nine dimensions. Each dimension takes the middle of their scores, so no single model can swing the result, and wherever they disagree, you see it.",
     visual: (
       <div className="bg-card border border-border rounded-lg p-5 space-y-3 text-sm">
         <p className="font-mono text-xs text-muted-foreground uppercase tracking-wide">How a score is made</p>
-        {[["Verity", "scores"], ["5-model council", "checks"], ["Disagreements", "flagged"]].map(([step, time]) => (
+        {[["5-model council", "scores"], ["Median per dimension", "combines"], ["Disagreements", "flagged"]].map(([step, time]) => (
           <div key={step} className="flex items-center justify-between">
             <span className="text-foreground">{step}</span>
             <span className="font-mono text-xs text-muted-foreground">{time}</span>

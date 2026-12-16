@@ -86,16 +86,15 @@ const Methodology = () => {
           <section className="space-y-3">
             <h2 className="text-lg font-semibold text-foreground">Who scores it</h2>
             <p className="text-muted-foreground">
-              <span className="text-foreground font-medium">Verity</span>, our own model trained
-              specifically to assess journalism, scores each article. A{" "}
-              <span className="text-foreground font-medium">council of five AI models</span> from
-              Anthropic, OpenAI, Google, xAI and Perplexity scores it independently as a check.
+              A <span className="text-foreground font-medium">council of five AI models</span> from
+              Anthropic, OpenAI, Google, xAI and Perplexity scores each article independently. When
+              the models split on a dimension, the result marks it as contested. Paid plans show each
+              model's score, dimension by dimension.
             </p>
             <p className="text-muted-foreground">
-              Verity's score is the one you see, and the two are never averaged. When the models split
-              on a dimension, the result marks it as contested. Paid plans show each model's score,
-              dimension by dimension. If Verity is unavailable, the council's score is used, and the
-              result says who scored it.
+              <span className="text-foreground font-medium">Verity</span>, our own model trained
+              specifically to assess journalism, is being retrained for the current scoring method.
+              Until it passes our quality checks as served, it does not score what you see.
             </p>
             <p className="text-muted-foreground">
               Within the council, each dimension takes the <em>median</em> of the models' scores, so a
