@@ -38,7 +38,7 @@ export const PLANS: Plan[] = [
     price: "$3",
     features: [
       "Everything in Free",
-      "No daily limit",
+      "20 new scores a day, up to 100 a month",
       "The full council breakdown: every model's score, dimension by dimension, and why they differ",
       "Reading analytics drawn from your own history",
     ],

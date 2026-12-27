@@ -11,7 +11,7 @@ const Terms = () => {
         <div className="mb-10 space-y-2">
           <p className="font-mono text-xs text-muted-foreground uppercase tracking-wide">Legal</p>
           <h1 className="text-3xl font-semibold text-foreground">Terms of Service</h1>
-          <p className="text-muted-foreground">Last updated: 2 November 2026</p>
+          <p className="text-muted-foreground">Last updated: 27 December 2026</p>
         </div>
 
         <div className="prose-custom space-y-8 text-sm text-foreground leading-relaxed">
@@ -90,6 +90,15 @@ const Terms = () => {
               shown at checkout is the amount you pay, including any VAT or sales tax we are required
               to charge.
             </p>
+            <p className="text-muted-foreground">
+              There is no minimum period. The minimum total you pay is one month's payment. No
+              notice is needed to cancel. About every six months we will email you a reminder,
+              between 14 and 7 days before the payment it is about.
+            </p>
+            <p className="text-muted-foreground">
+              New scores on Dedicated are limited to 20 a day and 100 a calendar month, counted in
+              UTC. Articles TruthScore has already scored do not count.
+            </p>
 
             <h3 className="text-base font-medium text-foreground">5.2 Cancelling</h3>
             <p className="text-muted-foreground">
@@ -106,7 +115,8 @@ const Terms = () => {
               Dedicated until the end of the month you have already paid for, and then your account
               moves to the Free plan. We do not delete your account or your scoring history when
               you cancel; features that are part of Dedicated only are locked again until you
-              resubscribe. Deleting your account (section 10) also cancels any subscription.
+              resubscribe. Cancel your subscription before deleting your account: we can't delete an
+              account while its subscription is active.
             </p>
 
             <h3 className="text-base font-medium text-foreground">5.3 Refunds</h3>
@@ -143,20 +153,22 @@ const Terms = () => {
             </p>
 
             <h3 className="text-base font-medium text-foreground">
-              5.4 Your right to cancel if you live in the UK or EU
+              5.4 Your right to cancel in the first 14 days
             </h3>
             <p className="text-muted-foreground">
-              If you are a consumer in the UK or the European Union, the law gives you 14 days from
-              the day you subscribe to withdraw from the contract without giving a reason. Because
-              Dedicated starts as soon as you subscribe, you could otherwise have to pay for the
-              days you used before withdrawing. We don't ask for that: the full refund in section
-              5.3 covers the whole 14 days, so withdrawing costs you nothing. To withdraw, email{" "}
+              You can cancel within 14 days of subscribing, without giving a reason, and get a full
+              refund. The period starts on the day you subscribe and ends at the end of the 14th day
+              after it (UK time). Using the Service does not lose you this right, and we deduct
+              nothing for the days you used. We make the refund within 14 days of you cancelling. If
+              you are a consumer in the UK or the European Union, the law gives you this right; we
+              offer it to every customer. To use it, email{" "}
               <a href="mailto:billing@truthscore.ai" className="text-primary hover:underline">
                 billing@truthscore.ai
               </a>{" "}
-              with your name, the email address on your account and a statement that you are
-              withdrawing. You can use the model withdrawal form below, but you don't have to. The
-              right applies to your first subscription, not to each monthly renewal.
+              before the period ends. Any clear statement that you want to cancel is enough; please
+              send it from the address on your account so we can find it. You can use the model
+              withdrawal form below, but you don't have to. The right applies when you first
+              subscribe, not to each monthly renewal.
             </p>
             <div className="rounded-md border border-border p-4 space-y-2 text-muted-foreground">
               <p className="text-foreground font-medium">Model withdrawal form</p>
@@ -194,6 +206,17 @@ const Terms = () => {
               through after the last attempt, your subscription ends and your account moves to the
               Free plan. You won't owe us for the unpaid month, and you can subscribe again
               whenever you like.
+            </p>
+
+            <h3 className="text-base font-medium text-foreground">5.7 Complaints</h3>
+            <p className="text-muted-foreground">
+              To complain about a payment, your subscription or the Service, email{" "}
+              <a href="mailto:billing@truthscore.ai" className="text-primary hover:underline">
+                billing@truthscore.ai
+              </a>{" "}
+              and tell us what went wrong. We will reply within 30 days. We are not currently a
+              member of an alternative dispute resolution scheme. This does not affect your right to
+              go to court (section 12).
             </p>
           </section>
 
@@ -244,8 +267,8 @@ const Terms = () => {
           <section className="space-y-3">
             <h2 className="text-lg font-semibold text-foreground">10. Termination</h2>
             <p className="text-muted-foreground">
-              You may delete your account at any time; doing so cancels any paid subscription (see
-              section 5.2). We may suspend or terminate your account if you breach these Terms, with
+              You may delete your account at any time. If you have a paid subscription, cancel it
+              first (see section 5.2). We may suspend or terminate your account if you breach these Terms, with
               reasonable notice where practicable. On termination, your
               right to use the Service ends and we will delete your personal data in accordance with
               our <Link to="/privacy" className="text-primary hover:underline">Privacy Policy</Link>.
